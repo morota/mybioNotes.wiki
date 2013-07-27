@@ -24,3 +24,4 @@ Given these files, variant discovery software output VCF. Some well-known varian
 * GATK
 * SAMtools
 * FreeBayes
+* VariantTools

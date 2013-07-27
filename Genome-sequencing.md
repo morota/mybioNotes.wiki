@@ -25,3 +25,8 @@ Given these files, variant discovery software output VCF. Some well-known varian
 * SAMtools
 * FreeBayes
 * VariantTools
+
+## Annotation
+SIFT and PolyPhen perform identification of functional missense mutation. 
+
+* ANNOVAR

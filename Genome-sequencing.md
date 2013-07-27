@@ -30,3 +30,4 @@ Given these files, variant discovery software output VCF. Some well-known varian
 SIFT, PolyPhen, and snpEff perform identification of functional missense mutation. They evaluate potential consequence of a SNV or an amino acid substitution on protein function. 
 
 * ANNOVAR
+* QuickAnnotator

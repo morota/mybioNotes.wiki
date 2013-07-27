@@ -17,3 +17,5 @@ A spliced read aligner that allows us to map reads over exon/intron junctions is
 
 ### TopHat
 Tophat internally uses Bowtie to align reads. 
+
+More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSplice, and STAR. 

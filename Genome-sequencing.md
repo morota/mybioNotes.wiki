@@ -7,6 +7,9 @@ Whole genome sequencing
 * mapping
 * variants and Indel calling
 
+## DNA sequencing
+While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 
+
 ## Mapping
 
 ### BWA 

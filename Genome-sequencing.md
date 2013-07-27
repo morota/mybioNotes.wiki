@@ -10,5 +10,5 @@ Whole genome sequencing
 ## Mapping
 
 ### BWA 
-BWA version 0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM. 
+BWA-0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM. 
 

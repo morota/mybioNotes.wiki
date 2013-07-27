@@ -9,7 +9,7 @@ Whole genome sequencing
 * annotation
 
 ## DNA sequencing
-A common output file formats after running DNA sequencing machines is FASTQ file. While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 
+A common output file format after running DNA sequencing machines is FASTQ file. While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 
 
 ## Mapping
 Majority of aligners read FASTQ files and spit SAM files that store 

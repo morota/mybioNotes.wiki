@@ -1,5 +1,6 @@
+A major application of RNA-Seq study is to estimate the relative expression level of genes and detect their alternative splicing isoforms. A nice interactive literature review is [here](http://blog.sbgenomics.com/interactive-rna-seq-literature-review/).  
+
 # General work flow
-A major application of RNA-Seq study is to estimate the relative expression level of genes and detect their alternative splicing isoforms.
 
 * cDNA sequencing 
 * quality control

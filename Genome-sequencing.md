@@ -18,4 +18,8 @@ BWA-0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM.
 
 ### Variants and Indel calling
 Most of mappers produce aligned reads in SAM/BAM format. 
-Given these files, variant discovery software output VCF. 
+Given these files, variant discovery software output VCF. Some well-known variant detectors are
+* GATK
+* SAMtools
+* FreeBayes
+

@@ -9,7 +9,7 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 * differential expression analysis 
 
 ## Quality control
-FASTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
+FasTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
 
 
 ## Mapping

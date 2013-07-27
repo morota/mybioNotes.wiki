@@ -5,7 +5,7 @@ Whole genome sequencing
 * DNA sequencing 
 * quality control
 * mapping
-* variants calling
+* variants and Indel calling
 
 ## Mapping
 

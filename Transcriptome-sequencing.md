@@ -13,7 +13,7 @@ FASTQC is a tool to overview sequence quality and find potential adapter contami
 
 
 # Mapping
-A spliced read aligner that allows us to map reads over exon/intron junctions is required. 
+A spliced read aligner that allows us to map reads over exon/intron junctions is required. A comprehensive list of mappers is well summarized at [HTS mappers](http://wwwdev.ebi.ac.uk/fg/hts_mappers/).
 
 ### TopHat
 Tophat internally uses Bowtie to align reads. 

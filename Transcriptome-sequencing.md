@@ -7,3 +7,7 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 * mapping
 * estimate the relative abundances of transcripts 
 * differential expression analysis 
+
+# Mapping
+
+A spliced read aligner that allows you to map reads over exon/intron junctions is required. 

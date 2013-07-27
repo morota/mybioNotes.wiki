@@ -3,5 +3,5 @@
 * cDNA sequencing 
 * quality control
 * mapping
-* estimates the relative abundances of transcripts 
+* estimate the relative abundances of transcripts 
 * differential expression analysis 

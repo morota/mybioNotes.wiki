@@ -1,5 +1,4 @@
 # General work flow
-
 A major application of RNA-Seq study is to estimate the relative expression level of genes and detect their alternative splicing isoforms.
 
 * cDNA sequencing 
@@ -9,5 +8,7 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 * differential expression analysis 
 
 # Mapping
-
 A spliced read aligner that allows us to map reads over exon/intron junctions is required. 
+
+## TopHat
+Tophat internally uses Bowtie to align reads. 

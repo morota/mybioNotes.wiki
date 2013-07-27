@@ -6,6 +6,7 @@ Whole genome sequencing
 * quality control
 * mapping
 * variants and Indel calling
+* annotation
 
 ## DNA sequencing
 While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 

@@ -10,5 +10,5 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 # Mapping
 A spliced read aligner that allows us to map reads over exon/intron junctions is required. 
 
-## TopHat
+### TopHat
 Tophat internally uses Bowtie to align reads. 

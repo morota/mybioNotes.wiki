@@ -1,1 +1,1 @@
-Welcome to the Bioconductor wiki!
+Welcome to the BioconductorNotes wiki!

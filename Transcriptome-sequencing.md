@@ -35,28 +35,22 @@ More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSpli
 ## Estimate the relative abundances of transcripts
 
 ## Differential expression analysis
-
-1. Models based on negative binomial distribution
+ * baySeq
+ * EBSeq
  * edgeR
  * DESeq
- * NBPSeq
-
-2. Poisson model
- * TSPM
-
-3. Gaussian models applied after transformation of data 
+ * limma
  * MAANOVA
+ * NBPSeq
+ * NOISeq
+ * SAM
+ * SAMseq
+ * ShrinkSeq
+ * TSPM
+ * voom(+limma)
+ * vst(+limma)
 
-baySeq
-EBSeq
-NOISeq
-SAMseq
-ShrinkSeq
-limma
-voom(+limma)
-vst(+limma)
-
-4. Comparison papers
+Comparison papers
 * C Soneson and M Delorenzi (2013). [A comparison of methods for differential expression analysis of RNA-seq data](http://www.biomedcentral.com/1471-2105/14/91). BMC Bioinformatics.
 * Seyednasrollah F, Laiho A, Elo LL. (2013) [Comparison of software packages for detecting differential expression in RNA-seq studies](http://bib.oxfordjournals.org/content/early/2013/12/02/bib.bbt086.long). Brief Bioinform. 
 

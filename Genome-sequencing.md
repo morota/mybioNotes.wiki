@@ -21,8 +21,10 @@ Genome assembler software.
 * Bambus2 
 * Celera Assembler
 * MSR-CA
+* Ray
 * SGA
 * SOAPdenovo
+* SPAdes
 
 
 

@@ -1,6 +1,6 @@
 ### Sequencing 
 * Illumina
-* Life Technologies
+* Life Technologies (Thermo Fisher Scientific)
 * Pacefic Biosciences
 * 454 Life Sciences (Roche)
 

@@ -23,3 +23,10 @@ More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSpli
 ## Estimate the relative abundances of transcripts
 
 ## Differential expression analysis
+
+1. Models based on negative binomial distribution
+ * edgeR
+ * DESeq
+2. Gaussian models applied after transformation of data 
+ * MAANOVA
+

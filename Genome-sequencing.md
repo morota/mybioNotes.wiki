@@ -15,6 +15,8 @@ A common output file format after running DNA sequencing machines is FASTQ or FA
 Majority of aligners read FASTQ files and spit SAM files that store 
 sequences coupled with positions with respect to a given reference genome. Gapped aligners are suited for Indel detection. 
 
+In a nutshell, contigs join reads and scaffolds join contigs.
+
 ### BWA 
 BWA-0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM. 
 

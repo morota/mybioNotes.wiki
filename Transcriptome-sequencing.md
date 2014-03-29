@@ -56,3 +56,7 @@ limma
 voom(+limma)
 vst(+limma)
 
+4. Comparison papers
+* C Soneson and M Delorenzi (2013). [A comparison of methods for differential expression analysis of RNA-seq data](http://www.biomedcentral.com/1471-2105/14/91). BMC Bioinformatics.
+
+

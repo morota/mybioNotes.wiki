@@ -13,7 +13,7 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 FasTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
 
 ## De novo assembly
-de novo RNA-Seq assembler software
+de novo RNA-Seq assembler software. Ideal world is to have a single contig. 
 * Trans-ABySS
 * MIRA
 * SOAPdenovo-trans
@@ -39,6 +39,20 @@ More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSpli
 1. Models based on negative binomial distribution
  * edgeR
  * DESeq
-2. Gaussian models applied after transformation of data 
+ * NBPSeq
+
+2. Poisson model
+ * TSPM
+
+3. Gaussian models applied after transformation of data 
  * MAANOVA
+
+baySeq
+EBSeq
+NOISeq
+SAMseq
+ShrinkSeq
+limma
+voom(+limma)
+vst(+limma)
 

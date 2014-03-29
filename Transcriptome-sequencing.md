@@ -14,8 +14,12 @@ FasTQC is a tool to overview sequence quality and find potential adapter contami
 
 ## De novo assembly
 de novo RNA-Seq assembler software
-* [Trinity](http://trinityrnaseq.sourceforge.net/)
+* Trans-ABySS
 * MIRA
+* SOAPdenovo-trans
+* [Trinity](http://trinityrnaseq.sourceforge.net/)
+
+
 
 Comparison papers
 * Ren et al. (2012) Evaluating de Bruijn Graph Assemblers on 454 Transcriptomic Data. PLOS ONE. 

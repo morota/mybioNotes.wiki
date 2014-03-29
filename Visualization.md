@@ -10,3 +10,8 @@ Introduction to IGB Genome Browser
 * [Video1](http://blog.openhelix.eu/?p=18504)
 * [Video2](http://www.youtube.com/watch?v=NZSStR75fGc)
 * [Video3](http://www.youtube.com/watch?v=UTw1D_qAD8c)
+
+WebLogo
+Software for generating sequence logos.
+[WebLogo](http://weblogo.threeplusone.com/)
+[WebLogoを使ってみよう](http://blog.amelieff.jp/?day=20130920)

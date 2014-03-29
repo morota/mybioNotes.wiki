@@ -4,7 +4,7 @@ Whole genome sequencing
 
 1. DNA sequencing 
 2. quality control
-3. mapping (alignment)
+3. read mapping
 4. variants and Indel calling
 5. annotation
 

@@ -33,6 +33,8 @@ Tophat internally uses Bowtie to align reads.
 More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSplice, and STAR. 
 
 ## Estimate the relative abundances of transcripts
+Software for RNA-seq summarization and to quantify expression for read transcriptome. 
+* RSEM
 
 ## Differential expression analysis
  * baySeq

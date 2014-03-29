@@ -21,6 +21,7 @@ Genome assembler software.
 * Bambus2 
 * Celera Assembler
 * MSR-CA
+* Newbler (454 GS-series)
 * Ray
 * SGA
 * SOAPdenovo

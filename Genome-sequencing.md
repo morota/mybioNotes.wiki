@@ -2,11 +2,11 @@ Whole genome sequencing
 
 # General work flow
 
-* DNA sequencing 
-* quality control
-* mapping
-* variants and Indel calling
-* annotation
+1. DNA sequencing 
+2. quality control
+3. mapping (alignment)
+4. variants and Indel calling
+5. annotation
 
 ## DNA sequencing
 A common output file format after running DNA sequencing machines is FASTQ or FASTA file. While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 

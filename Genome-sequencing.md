@@ -15,6 +15,8 @@ A common output file format after running DNA sequencing machines is FASTQ or FA
 ## De novo assembly
 Genome assembler software.
 * Velvet
+* [Minia](http://minia.genouest.org/)
+
 
 
 

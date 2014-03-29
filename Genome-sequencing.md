@@ -4,12 +4,19 @@ Whole genome sequencing
 
 1. DNA sequencing 
 2. quality control
-3. read mapping
-4. variants and Indel calling
-5. annotation
+3. de novo assembly  
+4. read mapping
+5. variants and Indel calling
+6. annotation
 
 ## DNA sequencing
 A common output file format after running DNA sequencing machines is FASTQ or FASTA file. While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 
+
+## De novo assembly
+Genome assembler software.
+* Velvet
+
+
 
 ## Mapping
 Majority of aligners read FASTQ files and spit SAM files that store 

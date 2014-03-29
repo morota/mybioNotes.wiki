@@ -4,13 +4,17 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 
 1. cDNA sequencing 
 2. quality control
-3a. [mapping](https://github.com/morota/Bioconductor/wiki/Transcriptome-sequencing#Mapping)
-3b. assembly 
-4. estimate the relative abundances of transcripts 
-5. differential expression analysis 
+3. de novo assembly 
+4. [mapping](https://github.com/morota/Bioconductor/wiki/Transcriptome-sequencing#Mapping)
+5. estimate the relative abundances of transcripts 
+6. differential expression analysis 
 
 ## Quality control
 FasTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
+
+## De novo assembly
+de novo RNA-Seq assembler software
+* [Trinity](http://trinityrnaseq.sourceforge.net/)
 
 
 ## Mapping
@@ -20,8 +24,6 @@ A spliced read aligner that allows us to map reads over exon/intron junctions is
 Tophat internally uses Bowtie to align reads. 
 
 More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSplice, and STAR. 
-
-## Assembly
 
 ## Estimate the relative abundances of transcripts
 

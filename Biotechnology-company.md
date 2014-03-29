@@ -2,7 +2,7 @@
 * Illumina
 * Life Technologies
 * Pacefic Biosciences
-* 454 Life Sciences
+* 454 Life Sciences (Roche)
 
 ### Statistical and bioinformatics analysis software
 * Biomatters

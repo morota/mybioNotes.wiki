@@ -56,6 +56,9 @@ See [this](http://seqanswers.com/forums/showpost.php?p=98949&postcount=32&buffer
  * voom(+limma)
  * vst(+limma)
 
+R Packages
+* TCC
+
 Comparison papers
 * C Soneson and M Delorenzi (2013). [A comparison of methods for differential expression analysis of RNA-seq data](http://www.biomedcentral.com/1471-2105/14/91). BMC Bioinformatics.
 * Seyednasrollah F, Laiho A, Elo LL. (2013) [Comparison of software packages for detecting differential expression in RNA-seq studies](http://bib.oxfordjournals.org/content/early/2013/12/02/bib.bbt086.long). Brief Bioinform. 

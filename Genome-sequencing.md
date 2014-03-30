@@ -29,7 +29,7 @@ Genome assembler software.
 * SPAdes
 
 Review papers
-El-Metwally et al. (2013) [Next-Generation Sequence Assembly: Four Stages of Data Processing and Computational Challenges](http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003345). PLoS Comput Biol. 
+* El-Metwally et al. (2013) [Next-Generation Sequence Assembly: Four Stages of Data Processing and Computational Challenges](http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003345). PLoS Comput Biol. 
 
 
 

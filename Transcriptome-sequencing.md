@@ -56,7 +56,7 @@ See [this](http://seqanswers.com/forums/showpost.php?p=98949&postcount=32&buffer
  * voom(+limma)
  * vst(+limma)
 
-R Packages
+Bioconductor Packages
 * TCC
 
 Comparison papers

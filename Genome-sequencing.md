@@ -19,6 +19,7 @@ Genome assembler software.
 * ALLPATHS-LG
 * ABySS
 * Bambus2 
+* CABOG (Celera Assembler pipeline revised for 454 data)
 * Celera Assembler
 * MSR-CA
 * Newbler (454 GS-series)

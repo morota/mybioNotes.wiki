@@ -37,6 +37,7 @@ More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSpli
 ## Estimate the relative abundances of transcripts
 Software for RNA-seq summarization and to quantify expression for read transcriptome. 
 * RSEM
+* eXpress
 
 See [this](http://seqanswers.com/forums/showpost.php?p=98949&postcount=32&buffer_share=75dad&utm_source=buffer) post. 
 

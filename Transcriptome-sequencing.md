@@ -9,6 +9,8 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 5. estimate the relative abundances of transcripts 
 6. differential expression analysis 
 
+A nice [figure](http://figshare.com/articles/Methods_to_Study_Splicing_from_RNA_Seq/679993) summarizing the above steps. 
+
 ## Quality control
 FasTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
 
@@ -38,11 +40,13 @@ More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSpli
 Software for RNA-seq summarization and to quantify expression for read transcriptome. 
 * RSEM
 * eXpress
+* Cufflinks
 
 See [this](http://seqanswers.com/forums/showpost.php?p=98949&postcount=32&buffer_share=75dad&utm_source=buffer) post. 
 
 ## Differential expression analysis
  * baySeq
+ * Cuffdiff
  * EBSeq
  * edgeR
  * DESeq

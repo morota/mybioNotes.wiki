@@ -29,12 +29,16 @@ Comparison papers
 ## Mapping
 A spliced read aligner that allows us to map reads over exon/intron junctions is required. A comprehensive list of mappers is well summarized at [HTS mappers](http://wwwdev.ebi.ac.uk/fg/hts_mappers/).
 
-* MapSplice
-
 ### TopHat
 Tophat internally uses Bowtie to align reads. 
 
-More examples of splice aware aligners are GSNAP, MapSplice, SpliceMap, SoapSplice, and STAR. 
+Some examples of splice aware aligners are
+* TopHat
+* MapSplice
+* GSNAP
+* SpliceMa
+* SoapSplice
+* STAR. 
 
 ## Estimate the relative abundances of transcripts
 Software for RNA-seq summarization and to quantify expression for read transcriptome. 

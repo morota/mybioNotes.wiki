@@ -1,4 +1,4 @@
-# Major techniques 
+## Major techniques 
 
 Most popular techniques for gene expression studies are
 * Northern blot

@@ -6,6 +6,7 @@ Software for viewing BAM/VCF.
 * [Integrative Genomics Viewer](http://www.broadinstitute.org/igv/home) (IGV) 
 * [GBrowse](http://gbrowse.org/index.html) 
 * [JBrowse](http://jbrowse.org/)
+* [Chrovis](https://chrov.is/) (Human genome only as of 04/2014) 
 
 Video
 Introduction to IGB Genome Browser

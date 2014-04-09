@@ -1,1 +1,1 @@
-Welcome to the BioconductorNotes wiki!
+Welcome to the myNotes wiki!

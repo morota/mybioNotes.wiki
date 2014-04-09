@@ -8,5 +8,6 @@
 * [mged12-deep-sequencing-analysis](http://mged12-deep-sequencing-analysis.wikispaces.com/)
 
 
-## Video
+## Japanese
 * [イベント – ウェビナー – イルミナ株式会社](http://www.illuminakk.co.jp/events/webinar_japan.ilmn)
+* [DDBJing講習会 アーカイブ | DDBJ](http://www.ddbj.nig.ac.jp/ddbjing/dl.html)

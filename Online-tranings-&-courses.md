@@ -6,6 +6,8 @@
 ## Statistical Genomics
 * [UAB Section on Statistical Genetics](http://www.soph.uab.edu/ssg/courses)
 
+## Video
+* [Online Courses: Illumina Sequencing](http://support.illumina.com/training/sequencing_training.ilmn)
 
 ## Misc
 * [mged12-deep-sequencing-analysis](http://mged12-deep-sequencing-analysis.wikispaces.com/)

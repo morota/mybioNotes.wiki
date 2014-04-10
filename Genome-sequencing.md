@@ -34,8 +34,7 @@ Review papers
 
 
 ## Mapping
-Majority of aligners read FASTQ files and spit SAM files that store 
-sequences coupled with positions with respect to a given reference genome. Gapped aligners are suited for Indel detection. 
+Majority of aligners read FASTQ files and spit [SAM](http://samtools.github.io/hts-specs/SAMv1.pdf) files that store sequences coupled with positions with respect to a given reference genome. Gapped aligners are suited for Indel detection. 
 
 In a nutshell, contigs join reads and scaffolds join contigs.
 

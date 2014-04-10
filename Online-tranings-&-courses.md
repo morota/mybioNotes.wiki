@@ -1,5 +1,6 @@
 ## SAMtools
 * [SAMtools - Primer / Tutorial](http://biobits.org/samtools_primer.html)
+* [SAM flags](http://picard.sourceforge.net/explain-flags.html)
 
 
 ## Statistical Genomics

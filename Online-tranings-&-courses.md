@@ -1,4 +1,6 @@
 ## SAMtools
+* [SAMtools - Primer / Tutorial](http://biobits.org/samtools_primer.html)
+
 
 ## Statistical Genomics
 * [UAB Section on Statistical Genetics](http://www.soph.uab.edu/ssg/courses)

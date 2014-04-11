@@ -12,6 +12,7 @@
 * [Online Courses: Illumina Sequencing](http://support.illumina.com/training/sequencing_training.ilmn)
 
 ## Misc
+* [Broad Workshops](http://www.broadinstitute.org/partnerships/education/broade/broad-workshops)
 * [mged12-deep-sequencing-analysis](http://mged12-deep-sequencing-analysis.wikispaces.com/)
 
 

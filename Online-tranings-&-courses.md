@@ -2,6 +2,8 @@
 * [SAMtools - Primer / Tutorial](http://biobits.org/samtools_primer.html)
 * [Explain SAM flags](http://picard.sourceforge.net/explain-flags.html)
 
+## bedtools
+* [bedtools Tutorial - cshl2013](http://quinlanlab.org/tutorials/cshl2013/bedtools.html)
 
 ## Statistical Genomics
 * [UAB Section on Statistical Genetics](http://www.soph.uab.edu/ssg/courses)

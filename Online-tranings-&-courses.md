@@ -14,6 +14,7 @@
 
 ## Misc
 * [Broad Workshops](http://www.broadinstitute.org/partnerships/education/broade/broad-workshops)
+* [Rosalind](http://rosalind.info/problems/locations/)
 * [mged12-deep-sequencing-analysis](http://mged12-deep-sequencing-analysis.wikispaces.com/)
 
 

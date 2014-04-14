@@ -17,6 +17,8 @@ FasTQC is a tool to overview sequence quality and find potential adapter contami
 
 Adapter trimming software includes 
 * cutadapt
+* ConDeTri
+* clean_reads
 * FastX-Toolkit（fastxclipper)
 * tagDust
 * tagcleaner

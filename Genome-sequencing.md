@@ -12,6 +12,15 @@ Whole genome sequencing
 ## DNA sequencing
 A common output file format after running DNA sequencing machines is FASTQ or FASTA file. While FASTQ format contains quality value associated with each base, there is no such requirement for FASTA format. 
 
+## Quality control
+FasTQC is a tool to overview sequence quality and find potential adapter contaminations. 
+
+Adapter trimming software includes 
+* cutadapt
+* FastX-Toolkit（fastxclipper)
+* tagDust
+* tagcleaner
+
 ## De novo assembly
 Genome assembler software.
 * Velvet

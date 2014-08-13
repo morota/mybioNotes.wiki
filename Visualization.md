@@ -9,6 +9,7 @@ Software for viewing BAM/VCF.
 * [Chrovis](https://chrov.is/) (Human genome only as of 04/2014) 
 * [GenomeJack Browser](http://genomejack.net/gj_browser.html)
 * [Rgb](http://bioinformatics.ovsa.fr/Rgb) ([paper](http://bioinformatics.oxfordjournals.org/content/early/2014/04/21/bioinformatics.btu185.abstract.html))
+* [EpiViz](http://epiviz.github.io/)
 
 Video
 Introduction to IGB Genome Browser

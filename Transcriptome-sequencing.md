@@ -26,7 +26,7 @@ de novo RNA-Seq assembler software. Ideal world is to have a single contig.
 Comparison papers
 * Ren et al. (2012) Evaluating de Bruijn Graph Assemblers on 454 Transcriptomic Data. PLOS ONE. 
 
-## Mapping
+## Mapping assembly
 A spliced read aligner that allows us to map reads over exon/intron junctions is required. A comprehensive list of mappers is well summarized at [HTS mappers](http://wwwdev.ebi.ac.uk/fg/hts_mappers/).
 
 ### TopHat

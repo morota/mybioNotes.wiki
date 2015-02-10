@@ -20,7 +20,7 @@ de novo RNA-Seq assembler software. Ideal world is to have a single contig.
 * MIRA
 * SOAPdenovo-trans
 * [Trinity](http://trinityrnaseq.sourceforge.net/)
-
+* Oases
 
 
 Comparison papers

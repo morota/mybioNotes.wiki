@@ -51,7 +51,7 @@ Majority of aligners read FASTQ files and spit [SAM](http://samtools.github.io/h
 In a nutshell, contigs join reads and scaffolds join contigs.
 
 ### BWA 
-BWA-0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM. 
+BWA-0.7 comes with BWA-backtrack、BWA-SW、and BWA-MEM (75 base pairs or longer). 
 
 ## Variants and Indel calling
 Most of mappers produce aligned reads in SAM/BAM format. 

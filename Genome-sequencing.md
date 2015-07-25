@@ -61,7 +61,7 @@ Given these files, variant discovery software output VCF. Some well-known varian
 * FreeBayes
 * VariantTools
 
-Marking duplicate errors (e.g., artifacts from the PCR amplification) is usually only required for variant calling. 
+Marking duplicate errors (e.g., artifacts from the PCR amplification) is usually only required for variant calling. This can be done with tools, such as Picard or SAM Blaster.
 
 ## Annotation
 SIFT, PolyPhen, and snpEff perform identification of functional missense mutation. They evaluate potential consequence of a SNV or an amino acid substitution on protein function. 

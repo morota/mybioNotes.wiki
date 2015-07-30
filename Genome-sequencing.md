@@ -60,6 +60,8 @@ Given these files, variant discovery software output VCF. Some well-known varian
 * SAMtools
 * FreeBayes
 * VariantTools
+* vcflib
+  1. vcffilter
 
 Marking duplicate errors (e.g., artifacts from the PCR amplification) is usually only required for variant calling. This can be done with tools, such as Picard or SAM Blaster.
 

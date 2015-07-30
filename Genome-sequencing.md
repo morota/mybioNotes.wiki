@@ -58,6 +58,7 @@ Most of mappers produce aligned reads in SAM/BAM format.
 Given these files, variant discovery software output VCF. Some well-known variant detectors are
 * GATK
 * SAMtools
+ 1. bcftools
 * FreeBayes
 * VariantTools
 * vcflib

@@ -73,3 +73,4 @@ SIFT, PolyPhen, and snpEff perform identification of functional missense mutatio
 * QuickAnnotator
 * SAMtools
  1. bcftools
+* VEP

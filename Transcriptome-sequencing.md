@@ -12,7 +12,11 @@ A major application of RNA-Seq study is to estimate the relative expression leve
 A nice [figure](http://figshare.com/articles/Methods_to_Study_Splicing_from_RNA_Seq/679993) summarizing the above steps. 
 
 ## Quality control
-FasTQC is a tool to overview sequence quality and find potential adapter contaminations. Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
+FasTQC is a tool to overview sequence quality and find potential adapter contaminations. 
+
+1. RSeQC
+
+Adapter trimming software includes cutadapt, FastX-Toolkit（fastxclipper), and tagcleaner. 
 
 ## De novo assembly
 de novo RNA-Seq assembler software. Ideal world is to have a single contig. 
